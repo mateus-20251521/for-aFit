@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForçaFit - Cadastro</title>
+    <link href="estilo.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="imagem/icon.png">
+</head>
+<body>
+    <header id="topo">
+        <div class="container grid-topo">
+            <h1><a href="index.html"> <img src="imagem/logo.png"> </a></h1>
+            <nav id="menu-topo">
+                <label id="botaomenu" for="abremenu">
+                    <div class="linha"></div>
+                    <div class="linha"></div>
+                    <div class="linha"></div>
+                </label>
+                <input type="checkbox" id="abremenu"> 
+                <ul>
+                    <li> <a href="index.html">Home</a> </li>
+                </ul>
+            </nav>
+            </div>
+        </header>
+        <hr>
+        <section id="agenda">
+            <div class="container cadastro"><br>
+                <div id="fundo-texto2">
+                <h2>Agende sua Aula Experimental</h2>
+                </div><br>
+                <h4 id="subtitulo2"><strong>Campos do formulário<strong></h4>
+                <div id="agendar">
+                    <div id="dado1"><input type="text" placeholder="Nome" id="input-nome"></div><br>
+                    <div id="dado2"><input type="email" placeholder="E-emal" id="input-emal"></div>
+                    <div id="dado3"><input type="telefone" placeholder="Telefone" id="input-tell"></h4></div>
+                    <fieldset id="horario">
+                        <h4>Horário preferido:</h4>
+                   
+                            <label id="fundo">
+                                <input type="radio" name="horario" id="bolinha" value="manha">
+                                Manha
+                            </label>
+                            <label id="fundo">
+                                <input type="radio" name="horario" id="bolinha" value="tarde">
+                                tarde
+                            </label>
+                            <label id="fundo">
+                                <input type="radio" name="horario" id="bolinha" value="noite">
+                                noite
+                            </label>
+                       
+                    </fieldset>
+
+                    <fieldset id="escolha">
+                        <h4>Plano preferido:</h4>
+                   
+                            <label id="fundo2">
+                                <input type="radio" name="horario" id="bolinha" value="manha">
+                                 Básico
+                            </label>
+                            <label id="fundo2">
+                                <input type="radio" name="horario" id="bolinha" value="tarde">
+                                 Intermediário
+                            </label>
+                            <label id="fundo2">
+                                <input type="radio" name="horario" id="bolinha" value="noite">
+                                 Premium
+                            </label>
+                       
+                    </fieldset>
+                    <div id="botton">
+                    <a href=" "><B>Agendar Agora</B></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+</body>
+</html>
